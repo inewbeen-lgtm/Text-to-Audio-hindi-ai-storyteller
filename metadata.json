@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Hindi AI Storyteller",
+  "description": "A web application that transforms Hindi text into an engaging audio story using AI-powered text-to-speech. Users can select different AI voices and add background music to create a cinematic audio experience.",
+  "requestFramePermissions": []
+}
